@@ -1,3 +1,7 @@
+![Python](https://img.shields.io/badge/python-3.10+-blue)
+![License](https://img.shields.io/badge/license-MIT-green)
+![requests](https://img.shields.io/badge/requests-2.34.2-blue)
+![beautifulsoup4](https://img.shields.io/badge/beautifulsoup4-4.15.0-orange)
 # BooksParser
 
 Парсер для извлечения и обработки информации о книгах.
@@ -23,25 +27,32 @@ pip install -r requirements.txt
 
 ## Использование
 
-python bp.py --argument
-
 | Аргумент | Тип | Default | Описание |
 |----------|-----|---------|----------|
 | `--pages` | int | 2 | Сколько страниц парсить |
 | `--filename` | str | data | Имя файла без расширения |
 | `--format` | str | json | json, csv или both |
 
-```PS
-
-- python bp.py _Чистый запуск, (2 страницы, формат JSON)_
-- python bp.py --pages 10 _(Парсинг 10 страниц)_
-- python bp.py --format csv _(Сохранить в формате CSV)_
-- python bp.py --format both _(Сохранить в оба формата)_
-- python bp.py --filename my_books _(Своё имя файла)_                 
-
+# Чистый запуск (2 страницы, формат JSON)
+```bash
+python bp.py 
 ```
-
-
+# Парсинг 10 страниц
+```bash
+python bp.py --pages 10 
+```
+# Сохранение результата в формате CSV
+```bash
+python bp.py --format csv 
+```
+# Сохранение результата и в формате CSV и в формате JSON
+```bash
+python bp.py --format both 
+```
+# Выбор названия файла сохранения
+```bash
+python bp.py --filename my_books
+```                 
 
 ## Требования
 
