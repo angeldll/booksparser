@@ -56,7 +56,7 @@ python bp.py --filename my_books
 
 ## Требования
 
-- Python 3.7+
+- Python 3.10+
 - Зависимости указаны в `requirements.txt`
 
 ## Лицензия
